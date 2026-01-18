@@ -7,11 +7,11 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;   // ✅ missing import added
 
 @Entity
-@Table(name = "emp_3")
+// @Table(name = "emp_3")  // it is helping to create new TABLE
 public class Employee {
 	
 	@Id
-	@GeneratedValue(strategy = GenerationType.SEQUENCE)
+	// @GeneratedValue(strategy = GenerationType.SEQUENCE) // this is used for ID auto generation
 	int id;
 	String fn;
 	String ln;
